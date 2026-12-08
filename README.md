@@ -40,39 +40,53 @@ Git · GitHub · Figma
 ---
 
 ## Selected Projects
+01. WorkbookX — Spreadsheet Change Intelligence Platform
 
-### NEURIX — Disaster Response Coordination
+A software platform designed to compare spreadsheet versions and analyze changes at the cell, formula, and dependency levels.
 
-A disaster-response coordination prototype focused on emergency reporting, responder coordination, and resilient data synchronization.
+Key areas: Spreadsheet processing, formula analysis, dependency graphs, change detection, and impact analysis.
 
-- FastAPI backend and Expo-based mobile application
-- Authentication and API integration
-- Offline synchronization workflows
-- Emergency reporting and coordination features
+Repository
 
-**Repository:** [404RUPSAfound/NEURIX](https://github.com/404RUPSAfound/NEURIX)
+02. CHAKRAVYUH — AI-Powered Criminal Network Analysis
 
-### Kynapse Kids — Gamified Learning Platform
+An analytical project focused on exploring criminal network relationships and supporting structured investigation workflows.
 
-An educational product concept designed to make learning more engaging through interactive experiences for children.
+Key areas: Network analysis, graph-based intelligence, role-based access control, authentication, and auditability.
 
-- Gamified educational experiences
-- Child-focused user experience
-- AI-assisted learning concepts
+Repository
 
-**Repository:** [404RUPSAfound/KYNAPSEKIDS](https://github.com/404RUPSAfound/KYNAPSEKIDS)
+03. Kavach Proxy
 
-### LifeShield AI — Healthcare Assistance
+A software development project focused on proxy-based application and network functionality.
 
-An AI-focused healthcare project exploring ways to make medical information and health-related workflows more accessible.
+Key areas: Add the actual implemented networking, request-processing, and security capabilities here.
 
-**Repository:** [Explore my repositories](https://github.com/404RUPSAfound?tab=repositories)
+Repository
 
-### ATMOS — Weather Application
+04. Kynapse Kids — AI-Powered Gamified Learning
 
-A weather application focused on city-based weather search and presenting current weather information through a user-friendly interface.
+An interactive learning platform designed to make education engaging through gamification and an AI learning companion, Kyno.
 
-**Repository:** [Explore my repositories](https://github.com/404RUPSAfound?tab=repositories)
+Key areas: Application development, interactive learning, user experience, and AI integration.
+
+Repository
+
+05. NEURIX — Emergency Response & Coordination Platform
+
+A technology platform designed to support emergency response coordination through mobile and backend systems.
+
+Key areas: FastAPI, authentication, role-based access control, SOS workflows, and automated testing.
+
+Repository
+
+06. ATMOS — Weather Forecast Application
+
+A weather application that presents current weather conditions and forecast information through an interactive interface.
+
+Key areas: API integration, responsive frontend development, asynchronous requests, and data presentation.
+
+Repository
 
 ---
 
